@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "edition": "lig_amr_atlas",
-  "selection_note": "Selezione curata e aggiornata il 2026-11-19: studi regionali o locali con collegamento territoriale esplicito alla Liguria (titolo/abstract, o testo integrale open access per i casi dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali.",
+  "selection_note": "Selezione curata e aggiornata il 2026-12-24: studi regionali o locali con collegamento territoriale esplicito alla Liguria (titolo/abstract, o testo integrale open access per i casi dubbi). L'afferenza degli autori da sola non basta. Incluso PMID 43238452 (resistenza antifungina in candidemia, IRCCS Ospedale Policlinico San Martino) dopo verifica del testo integrale CC BY 4.0. Gli altri studi di sola resistenza antifungina e ai biocidi restano fuori (decisione di ambito ancora aperta per il resto del corpus). Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali.",
   "records": [
     {
       "id": "pubmed_41597159",
@@ -26,6 +26,18 @@
       "pmid": "42090283",
       "doi": "10.1093/jac/dkag162",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42090283/"
+    },
+    {
+      "id": "pubmed_43238452",
+      "year": 2026,
+      "title": "Changes in Candidemia Incidence, Epidemiology and Resistance: A 15-Year Retrospective Analysis in a Tertiary Hospital in Italy.",
+      "authors": "Bartalucci C et al.",
+      "journal": "J Fungi (Basel)",
+      "scope": "healthcare_amr",
+      "geographic_link": "IRCCS Ospedale Policlinico San Martino, Genova (candidemie 2009-2023). Scala: struttura nominata. Luogo verificato sul testo integrale.",
+      "pmid": "43238452",
+      "doi": "10.3390/jof12120883",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43238452/"
     },
     {
       "id": "pubmed_40142500",

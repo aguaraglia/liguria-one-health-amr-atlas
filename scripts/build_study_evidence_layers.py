@@ -56,6 +56,7 @@ ORGANISM = {
     "pubmed_31466372": "K. pneumoniae resistente ai carbapenemi dopo AMS", "pubmed_26464061": "K. pneumoniae resistente ai carbapenemi (batteriemie)",
     "pubmed_21155410": "uso di antibiotici e patogeni ospedalieri (PPS)", "pubmed_30589074": "antibiotici perioperatori in chirurgia laringotracheale",
     "pubmed_22418605": "profilassi antibiotica chirurgica",
+    "pubmed_43238452": "Candida spp. da candidemia (fluconazolo; C. auris)",
 }
 
 def load_json(path: Path) -> dict:
@@ -112,7 +113,7 @@ def main():
         layers[layer].append(feature(geometry, place, level, basis, [card(s) for s in ids], extra))
 
     P = lambda *ids: [f"pubmed_{i}" for i in ids]
-    add("human", P("21820758", "26464061", "33401591", "36551480", "38186699", "31466372", "34201722", "21155410"),
+    add("human", P("21820758", "26464061", "33401591", "36551480", "38186699", "31466372", "34201722", "21155410", "43238452"),
         point("san_martino"), POINTS["san_martino"][2], "struttura",
         place_basis("san_martino", "Ospedale San Martino nominato nell'abstract o nel testo integrale (per lo studio multicentrico, dati per centro in tabella)."))
     add("human", P("23524898", "23906074", "25812459", "27558493", "33021597", "35740127", "40142500", "38360651", "39204275",
