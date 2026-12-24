@@ -31,10 +31,12 @@ for r in rows:
         "source_url": f"https://pubmed.ncbi.nlm.nih.gov/{r['pmid']}/"})
 records.sort(key=lambda x: (-x["year"], x["id"]))
 out = {"schema_version": "1.0", "edition": "lig_amr_atlas",
-       "selection_note": ("Selezione curata e aggiornata il 2026-11-19: studi regionali o locali con collegamento "
+       "selection_note": ("Selezione curata e aggiornata il 2026-12-24: studi regionali o locali con collegamento "
                           "territoriale esplicito alla Liguria (titolo/abstract, o testo integrale open access per i casi "
-                          "dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola "
-                          "resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una "
+                          "dubbi). L'afferenza degli autori da sola non basta. Incluso PMID 43238452 (resistenza "
+                          "antifungina in candidemia, IRCCS Ospedale Policlinico San Martino) dopo verifica del testo "
+                          "integrale CC BY 4.0. Gli altri studi di sola resistenza antifungina e ai biocidi restano "
+                          "fuori (decisione di ambito ancora aperta per il resto del corpus). Non equivale a una "
                           "revisione sistematica e gli studi locali non sono trasformati in stime regionali."),
        "records": records}
 (ROOT / "public/data/literature-catalog.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")

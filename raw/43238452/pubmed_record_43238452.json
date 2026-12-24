@@ -1,0 +1,14 @@
+{
+ "pmid": "43238452",
+ "doi": "10.3390/jof12120883",
+ "pmc": "",
+ "title": "Changes in Candidemia Incidence, Epidemiology and Resistance: A 15-Year Retrospective Analysis in a Tertiary Hospital in Italy.",
+ "abstract": "Background: The global epidemiology of candidemia has been undergoing changes, with shifts towards non-albicans Candida species. We describe 15-year incidence, species, and resistance trends at an Italian tertiary-care hospital. Methods: We retrospectively identified candidemia episodes among adults hospitalized between 2009 and 2023. Incidence and resistance trends were assessed by binomial regression, expressed as risk ratios annual (RR) per 1000 admissions. Results: Among 568,069 admissions, 2753 candidemia episodes occurred (median age 74 years; 71.8% and 32.7% aged ≥65 and 80 years, respectively). C. albicans (41.4%) and C. parapsilosis (33.7%) predominated. Incidence rose from 3.13 to 6.85 episodes/1000 admissions (annual relative increase 9.3%, RR 1.093, 95% CI 1.083-1.102, p < 0.001); and was the highest for C. parapsilosis (RR 1.127 vs. C. albicans, p < 0.001), while rate of non-albicans species rose from 44.9% of episodes in 2009 to 67.7% in 2023. Species distribution changed significantly over time in medical, surgical, and ICU wards (p < 0.001 each). Fluconazole resistance rose from 6.4% to 32.6% (p < 0.001), driven mainly by C. parapsilosis (45.5% resistant); C. auris, detected since 2020, occurred mainly in the ICU. Conclusions: The incidence of candidemia at our institution was among the highest reported worldwide, mainly in elderly patients, with marked fluconazole-resistant C. parapsilosis increase and the emergence and subsequent endemic persistence of multidrug-resistant C. auris. These findings underscore the value of longitudinal surveillance in guiding empirical antifungal therapy and infection control.",
+ "first": "Bartalucci",
+ "year": "2026",
+ "aff": "Division of Infectious Diseases, Department of Health Sciences (DISSAL), University of Genova, 16132 Genoa, Italy. | Department of Infectious Diseases, Unidade Local de Saúde de Santo António, 4099-001 Porto, Portugal. | Infectious Diseases Unit, AOM-IRCCS Ospedale Policlinico San Martino, 16132 Genoa, Italy. | Department of Surgical Sciences and Integrated Diagnostics (DISC), University of Genoa, 16147 Genoa, Italy. | Microbiology Unit, AOM-IRCCS Ospedale Policlinico San Martino, 16132 Genoa, I",
+ "ptype": [
+  "Journal Article"
+ ],
+ "journal": "J Fungi (Basel)"
+}

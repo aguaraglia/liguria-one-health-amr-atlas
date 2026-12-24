@@ -2143,5 +2143,20 @@
   "fulltext_check": "PMC9787983 (Europe PMC fullTextXML, 2026-11-20): «A total of 517 Salmonella specimens were collected in 2018–2020 in Liguria»; nessun comune, provincia o struttura nominata.",
   "pmid_verified": "si",
   "doi_verified": "si (Crossref 1.00)"
+ },
+ {
+  "pmid": "43238452",
+  "doi": "10.3390/jof12120883",
+  "year": "2026",
+  "first_author": "Bartalucci",
+  "title": "Changes in Candidemia Incidence, Epidemiology and Resistance: A 15-Year Retrospective Analysis in a Tertiary Hospital in Italy.",
+  "sector": "healthcare_amr",
+  "scale": "struttura",
+  "place": "IRCCS Ospedale Policlinico San Martino, Genova (candidemie 2009-2023)",
+  "decision": "include",
+  "reason": "Integrazione 2026-12-24: titolo e abstract dicono «tertiary hospital in Italy»; il testo integrale MDPI (CC BY 4.0) nomina IRCCS Ospedale Policlinico San Martino, Genova. Studio di sola resistenza antifungina incluso per decisione curata su questo PMID; gli altri studi antifungini restano fuori.",
+  "fulltext_check": "MDPI HTML 2026-12-24 (raw/43238452/mdpi_jof12120883.html): «We conducted a retrospective single center study at a tertiary-care teaching hospital in Genoa, Italy (IRCCS Ospedale Policlinico San Martino)». Resistenza al fluconazolo da 6,4% (2009) a 32,6% (2023). C. auris rilevata dal 2020, soprattutto in ICU; conclusioni: persistenza endemica di C. auris multiresistente. Nessun PMCID al 2026-12-24.",
+  "pmid_verified": "si",
+  "doi_verified": "si (Crossref 1.00)"
  }
 ]

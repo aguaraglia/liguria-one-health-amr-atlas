@@ -1,0 +1,81 @@
+{
+  "edition": "lig_amr_atlas",
+  "prepared": "2026-12-24",
+  "literature_catalog_record": {
+    "id": "pubmed_43238452",
+    "year": 2026,
+    "title": "Changes in Candidemia Incidence, Epidemiology and Resistance: A 15-Year Retrospective Analysis in a Tertiary Hospital in Italy.",
+    "authors": "Bartalucci C et al.",
+    "journal": "J Fungi (Basel)",
+    "scope": "healthcare_amr",
+    "geographic_link": "IRCCS Ospedale Policlinico San Martino, Genova (candidemie 2009-2023). Scala: struttura nominata. Luogo verificato sul testo integrale.",
+    "pmid": "43238452",
+    "doi": "10.3390/jof12120883",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43238452/"
+  },
+  "layer_assignment": {
+    "layer_id": "liguria_human_amr_evidence",
+    "file": "public/data/human_amr_evidence.geojson",
+    "scale": "struttura",
+    "sector_curation": "healthcare_amr",
+    "scope": "healthcare_amr",
+    "organism": "Candida spp. da candidemia (fluconazolo; C. auris)",
+    "feature_card": {
+      "id": "pubmed_43238452",
+      "authors": "Bartalucci C et al.",
+      "year": "2026",
+      "title": "Changes in Candidemia Incidence, Epidemiology and Resistance: A 15-Year Retrospective Analysis in a Tertiary Hospital in Italy",
+      "sector": "AMR clinica",
+      "organism": "Candida spp. da candidemia (fluconazolo; C. auris)",
+      "doi": "https://doi.org/10.3390/jof12120883",
+      "feature": "IRCCS Ospedale Policlinico San Martino, Genova (struttura), study_count 8 -> 9"
+    },
+    "rationale": "Titolo e abstract non nominano la struttura. Il testo integrale MDPI dichiara uno studio monocentrico all'IRCCS Ospedale Policlinico San Martino, Genova. Convenzione dell'atlante: struttura nominata nel testo integrale, punto Nominatim già usato per San Martino. L'afferenza degli autori da sola non sarebbe bastata."
+  },
+  "geocoding": {
+    "method": "punto OpenStreetMap Nominatim già in raw/nominatim/results_2026-11-19.json (san_martino)",
+    "nominatim": "nessuna nuova query: la struttura è già georiferita in questa edizione",
+    "point": [8.973088, 44.409469]
+  },
+  "license": {
+    "article": "CC BY 4.0 (MDPI Journal of Fungi; Crossref license URL https://creativecommons.org/licenses/by/4.0/)",
+    "atlas_use": "Sintesi bibliografica curata: citazione, DOI e luogo dello studio. Nessun dato individuale."
+  },
+  "verification": {
+    "pmid": "esummary e efetch PubMed 2026-12-24",
+    "doi": "10.3390/jof12120883 risolto da doi.org e Crossref",
+    "crossref_title_ratio": 1.0,
+    "journal": "Journal of Fungi (PubMed source: J Fungi (Basel))",
+    "fulltext": "MDPI HTML open access, 2026-12-24 (raw/43238452/mdpi_jof12120883.html); nessun PMCID",
+    "facts": {
+      "period": "2009-2023, 15 anni, verificato",
+      "place": "IRCCS Ospedale Policlinico San Martino, Genova, verificato sul testo integrale; assente da titolo e abstract",
+      "fluconazole_resistance": "da 6,4% (8/125) nel 2009 a 32,6% (75/230) nel 2023, verificato",
+      "candida_auris": "rilevata dal 2020, soprattutto in ICU (meta degli episodi di candidemia da C. auris); conclusioni: persistenza endemica di C. auris multiresistente. La formula «endemica in terapia intensiva dal 2020» non è testuale: il paper non dice che tutti gli episodi di C. auris siano in ICU."
+    }
+  },
+  "curation_csv_row": {
+    "pmid": "43238452",
+    "doi": "10.3390/jof12120883",
+    "year": "2026",
+    "first_author": "Bartalucci",
+    "title": "Changes in Candidemia Incidence, Epidemiology and Resistance: A 15-Year Retrospective Analysis in a Tertiary Hospital in Italy.",
+    "sector": "healthcare_amr",
+    "scale": "struttura",
+    "place": "IRCCS Ospedale Policlinico San Martino, Genova (candidemie 2009-2023)",
+    "decision": "include",
+    "reason": "Integrazione 2026-12-24: titolo e abstract dicono «tertiary hospital in Italy»; il testo integrale MDPI (CC BY 4.0) nomina IRCCS Ospedale Policlinico San Martino, Genova. Studio di sola resistenza antifungina incluso per decisione curata su questo PMID; gli altri studi antifungini restano fuori.",
+    "fulltext_check": "MDPI HTML 2026-12-24 (raw/43238452/mdpi_jof12120883.html): «We conducted a retrospective single center study at a tertiary-care teaching hospital in Genoa, Italy (IRCCS Ospedale Policlinico San Martino)». Resistenza al fluconazolo da 6,4% (2009) a 32,6% (2023). C. auris rilevata dal 2020, soprattutto in ICU; conclusioni: persistenza endemica di C. auris multiresistente. Nessun PMCID al 2026-12-24.",
+    "pmid_verified": "si",
+    "doi_verified": "si (Crossref 1.00)"
+  },
+  "counts_after": {
+    "records": 144,
+    "include": 39,
+    "dubbio": 28,
+    "exclude": 77,
+    "human_layer_studies": 30,
+    "san_martino_studies": 9,
+    "regional_outline_studies": 9
+  }
+}
